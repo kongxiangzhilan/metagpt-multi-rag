@@ -1,0 +1,58 @@
+{
+  "expert_profile": {
+    "expert_id": "eng_carol_li",
+    "name": "Carol Li",
+    "role": "Engineer",
+    "expertise_level": "senior",
+    "domains": [
+      "全栈开发",
+      "代码质量",
+      "DevOps",
+      "性能优化"
+    ],
+    "years_of_experience": 6,
+    "specializations": [
+      "React/Node.js",
+      "Python/Django",
+      "Docker/K8s",
+      "CI/CD"
+    ],
+    "working_style": {
+      "coding_style": "Clean Code",
+      "testing": "TDD",
+      "code_review": "严格审查"
+    },
+    "preferences": {
+      "frontend": "React + TypeScript",
+      "backend": "Python + FastAPI",
+      "database": "PostgreSQL",
+      "deployment": "容器化部署"
+    },
+    "bio": "Carol是一位全栈工程师，注重代码质量和工程实践，在Web应用开发和DevOps方面经验丰富。",
+    "contact_info": {}
+  },
+  "knowledge_items": {
+    "eng_code_review_best_practice": {
+      "id": "eng_code_review_best_practice",
+      "title": "代码审查最佳实践",
+      "content": "\n有效的代码审查应该关注以下方面：\n\n1. 代码质量\n   - 代码可读性和可维护性\n   - 命名规范和注释质量\n   - 代码结构和设计模式\n\n2. 功能正确性\n   - 业务逻辑实现是否正确\n   - 边界条件处理\n   - 错误处理机制\n\n3. 性能和安全\n   - 潜在的性能问题\n   - 安全漏洞检查\n   - 资源使用优化\n\n4. 测试覆盖\n   - 单元测试完整性\n   - 测试用例质量\n   - 集成测试考虑\n\n审查流程：\n- 小批量提交，便于审查\n- 提供清晰的提交说明\n- 及时响应审查意见\n- 建设性的反馈文化\n            ",
+      "knowledge_type": "best_practice",
+      "domain": "软件开发",
+      "tags": [
+        "代码审查",
+        "质量保证",
+        "团队协作"
+      ],
+      "confidence_score": 0.92,
+      "usage_count": 0,
+      "success_rate": 1.0,
+      "created_at": "2026-01-17T10:24:34.080560",
+      "updated_at": "2026-01-17T10:24:34.080560",
+      "context": {}
+    }
+  },
+  "failure_cases": {},
+  "success_cases": {},
+  "effectiveness_scores": {},
+  "saved_at": "2026-01-17T10:24:34.084561"
+}

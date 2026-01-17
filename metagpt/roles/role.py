@@ -47,6 +47,7 @@ from metagpt.schema import (
 from metagpt.strategy.planner import Planner
 from metagpt.utils.common import any_to_name, any_to_str, role_raise_decorator
 from metagpt.utils.repair_llm_raw_output import extract_state_value_from_output
+from metagpt.rag.simple_rag import RoleRAGManager, SimpleRAG  # 添加RAG支持
 
 PREFIX_TEMPLATE = """You are a {profile}, named {name}, your goal is {goal}. """
 CONSTRAINT_TEMPLATE = "the constraint is {constraints}. "
@@ -150,6 +151,10 @@ class Role(BaseRole, SerializationMixin, ContextMixin, BaseModel):
     rc: RoleContext = Field(default_factory=RoleContext)
     addresses: set[str] = set()
     planner: Planner = Field(default_factory=Planner)
+    
+    # RAG相关属性
+    rag: Optional[SimpleRAG] = Field(default=None, exclude=True)  # RAG检索器
+    enable_rag: bool = True  # 是否启用RAG
 
     # builtin variables
     recovered: bool = False  # to tag if a recovered role
@@ -178,6 +183,10 @@ class Role(BaseRole, SerializationMixin, ContextMixin, BaseModel):
 
         if self.latest_observed_msg:
             self.recovered = True
+        
+        # 初始化RAG
+        if self.enable_rag and not self.rag:
+            self._init_rag()
 
     @property
     def todo(self) -> Action:
@@ -216,6 +225,40 @@ class Role(BaseRole, SerializationMixin, ContextMixin, BaseModel):
     def _reset(self):
         self.states = []
         self.actions = []
+    
+    def _init_rag(self):
+        """初始化RAG检索器"""
+        try:
+            rag_manager = RoleRAGManager()
+            self.rag = rag_manager.get_rag_for_role(self.profile)
+            if self.rag and self.rag.enabled:
+                logger.info(f"{self.profile} RAG initialized successfully")
+            else:
+                logger.info(f"{self.profile} RAG not available, knowledge base not found")
+        except Exception as e:
+            logger.warning(f"Failed to initialize RAG for {self.profile}: {e}")
+            self.rag = None
+    
+    def _get_rag_context(self, query: str, top_k: int = 3) -> str:
+        """
+        从RAG知识库检索相关内容
+        
+        Args:
+            query: 查询文本
+            top_k: 返回top k个最相关的文档
+            
+        Returns:
+            检索到的上下文文本
+        """
+        if not self.enable_rag or not self.rag or not self.rag.enabled:
+            return ""
+        
+        try:
+            context = self.rag.get_context(query, top_k)
+            return context
+        except Exception as e:
+            logger.warning(f"RAG retrieval failed: {e}")
+            return ""
 
     @property
     def _setting(self):
@@ -380,7 +423,26 @@ class Role(BaseRole, SerializationMixin, ContextMixin, BaseModel):
 
     async def _act(self) -> Message:
         logger.info(f"{self._setting}: to do {self.rc.todo}({self.rc.todo.name})")
-        response = await self.rc.todo.run(self.rc.history)
+        
+        # 从RAG知识库检索相关内容
+        rag_context = ""
+        if self.enable_rag and self.rag:
+            # 使用最近的历史消息作为查询
+            recent_history = self.rc.history[-3:] if len(self.rc.history) >= 3 else self.rc.history
+            query = "\n".join([str(msg.content) for msg in recent_history])
+            rag_context = self._get_rag_context(query, top_k=2)
+            
+            if rag_context:
+                logger.info(f"{self.profile} retrieved RAG context")
+        
+        # 将RAG上下文添加到历史记录中（临时）
+        history_with_rag = self.rc.history
+        if rag_context:
+            # 创建一个包含RAG上下文的临时消息
+            rag_msg = Message(content=rag_context, role="system")
+            history_with_rag = list(self.rc.history) + [rag_msg]
+        
+        response = await self.rc.todo.run(history_with_rag)
         if isinstance(response, (ActionOutput, ActionNode)):
             msg = AIMessage(
                 content=response.content,

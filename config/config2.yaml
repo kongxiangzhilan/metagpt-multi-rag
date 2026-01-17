@@ -2,7 +2,7 @@
 # Reflected Code: https://github.com/geekan/MetaGPT/blob/main/metagpt/config2.py
 # Config Docs: https://docs.deepwisdom.ai/main/en/guide/get_started/configuration.html
 llm:
-  api_type: "openai"  # or azure / ollama / groq etc.
-  model: "gpt-4-turbo"  # or gpt-3.5-turbo
-  base_url: "https://api.openai.com/v1"  # or forward url / other llm url
-  api_key: "YOUR_API_KEY"
+  api_type: "openai"  # or azure / ollama / groq etc. Check LLMType for more options
+  model: "qwen/qwen3-235b-a22b"  # or gpt-3.5-turbo
+  base_url: "https://openrouter.ai/api/v1"  # or forward url / other llm url
+  api_key: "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"

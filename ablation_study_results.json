@@ -1,0 +1,1096 @@
+{
+  "experiment_info": {
+    "total_experiments": 40,
+    "timestamp": "2026-01-17T12:07:08.509455",
+    "architecture": "Human-KB One-to-One"
+  },
+  "results": [
+    {
+      "experiment_name": "Baseline",
+      "configuration": {
+        "human_machine_meeting": false,
+        "expert_knowledge_binding": false,
+        "conflict_resolution": false
+      },
+      "metrics": {
+        "average_score": 0.26954143096869915,
+        "total_score": 1.886790016780894,
+        "max_score": 0.33652601315501496,
+        "min_score": 0.21572115062244443
+      },
+      "execution_time": 0.10027432441711426,
+      "quality_scores": {
+        "requirement_completeness": 0.33652601315501496,
+        "solution_quality": 0.2941110416016369,
+        "risk_identification": 0.28395752630637,
+        "best_practice_adoption": 0.21572115062244443,
+        "execution_efficiency": 0.22730642734801404,
+        "error_prevention": 0.26286780526725395,
+        "knowledge_utilization": 0.26630005248015964
+      },
+      "error_count": 3,
+      "timestamp": "2026-01-17T12:07:07.776572"
+    },
+    {
+      "experiment_name": "Meeting Only",
+      "configuration": {
+        "human_machine_meeting": true,
+        "expert_knowledge_binding": false,
+        "conflict_resolution": false
+      },
+      "metrics": {
+        "average_score": 0.3745165587681221,
+        "total_score": 2.6216159113768547,
+        "max_score": 0.5873428931710352,
+        "min_score": 0.25962843859570733
+      },
+      "execution_time": 0.0003323554992675781,
+      "quality_scores": {
+        "requirement_completeness": 0.5873428931710352,
+        "solution_quality": 0.47643320897291697,
+        "risk_identification": 0.2762962513075886,
+        "best_practice_adoption": 0.3197579402604137,
+        "execution_efficiency": 0.36511904824842945,
+        "error_prevention": 0.25962843859570733,
+        "knowledge_utilization": 0.33703813082076334
+      },
+      "error_count": 2,
+      "timestamp": "2026-01-17T12:07:07.777237"
+    },
+    {
+      "experiment_name": "Expert Knowledge Only",
+      "configuration": {
+        "human_machine_meeting": false,
+        "expert_knowledge_binding": true,
+        "conflict_resolution": false
+      },
+      "metrics": {
+        "average_score": 0.5397558735328062,
+        "total_score": 3.778291114729643,
+        "max_score": 0.7472839786723025,
+        "min_score": 0.33714448476623954
+      },
+      "execution_time": 8.7738037109375e-05,
+      "quality_scores": {
+        "requirement_completeness": 0.33714448476623954,
+        "solution_quality": 0.471234325565684,
+        "risk_identification": 0.6476118268481453,
+        "best_practice_adoption": 0.6310668038676988,
+        "execution_efficiency": 0.37896157874030323,
+        "error_prevention": 0.5649881162692696,
+        "knowledge_utilization": 0.7472839786723025
+      },
+      "error_count": 2,
+      "timestamp": "2026-01-17T12:07:07.777526"
+    },
+    {
+      "experiment_name": "Conflict Resolution Only",
+      "configuration": {
+        "human_machine_meeting": false,
+        "expert_knowledge_binding": false,
+        "conflict_resolution": true
+      },
+      "metrics": {
+        "average_score": 0.3967973515463893,
+        "total_score": 2.777581460824725,
+        "max_score": 0.6329568556057941,
+        "min_score": 0.21531947623367353
+      },
+      "execution_time": 2.384185791015625e-05,
+      "quality_scores": {
+        "requirement_completeness": 0.36005841030315155,
+        "solution_quality": 0.4044556192504739,
+        "risk_identification": 0.6329568556057941,
+        "best_practice_adoption": 0.39924396849598376,
+        "execution_efficiency": 0.30727082459621974,
+        "error_prevention": 0.45827630633942873,
+        "knowledge_utilization": 0.21531947623367353
+      },
+      "error_count": 1,
+      "timestamp": "2026-01-17T12:07:07.777746"
+    },
+    {
+      "experiment_name": "Full System",
+      "configuration": {
+        "human_machine_meeting": true,
+        "expert_knowledge_binding": true,
+        "conflict_resolution": true
+      },
+      "metrics": {
+        "average_score": 0.684034615060767,
+        "total_score": 4.788242305425369,
+        "max_score": 0.8142938226515948,
+        "min_score": 0.5557759668698988
+      },
+      "execution_time": 0.0003204345703125,
+      "quality_scores": {
+        "requirement_completeness": 0.594662670489754,
+        "solution_quality": 0.6964570908103787,
+        "risk_identification": 0.6640691848896955,
+        "best_practice_adoption": 0.8142938226515948,
+        "execution_efficiency": 0.5557759668698988,
+        "error_prevention": 0.6690804809207231,
+        "knowledge_utilization": 0.7939030887933243
+      },
+      "error_count": 0,
+      "timestamp": "2026-01-17T12:07:07.778254"
+    },
+    {
+      "experiment_name": "Baseline",
+      "configuration": {
+        "human_machine_meeting": false,
+        "expert_knowledge_binding": false,
+        "conflict_resolution": false
+      },
+      "metrics": {
+        "average_score": 0.5050956219270224,
+        "total_score": 3.5356693534891566,
+        "max_score": 0.5958308936877031,
+        "min_score": 0.4295039356101516
+      },
+      "execution_time": 0.10082197189331055,
+      "quality_scores": {
+        "requirement_completeness": 0.4382007644046571,
+        "solution_quality": 0.4963449450527766,
+        "risk_identification": 0.4295039356101516,
+        "best_practice_adoption": 0.5705974862894116,
+        "execution_efficiency": 0.4984991455716112,
+        "error_prevention": 0.5958308936877031,
+        "knowledge_utilization": 0.5066921828728453
+      },
+      "error_count": 3,
+      "timestamp": "2026-01-17T12:07:07.880139"
+    },
+    {
+      "experiment_name": "Meeting Only",
+      "configuration": {
+        "human_machine_meeting": true,
+        "expert_knowledge_binding": false,
+        "conflict_resolution": false
+      },
+      "metrics": {
+        "average_score": 0.5530820660961288,
+        "total_score": 3.8715744626729016,
+        "max_score": 0.728798470721703,
+        "min_score": 0.40451630058429117
+      },
+      "execution_time": 0.0006537437438964844,
+      "quality_scores": {
+        "requirement_completeness": 0.728798470721703,
+        "solution_quality": 0.6864253990020113,
+        "risk_identification": 0.47892939319053507,
+        "best_practice_adoption": 0.40451630058429117,
+        "execution_efficiency": 0.5085989325642133,
+        "error_prevention": 0.5511656719738309,
+        "knowledge_utilization": 0.5131402946363169
+      },
+      "error_count": 1,
+      "timestamp": "2026-01-17T12:07:07.881309"
+    },
+    {
+      "experiment_name": "Expert Knowledge Only",
+      "configuration": {
+        "human_machine_meeting": false,
+        "expert_knowledge_binding": true,
+        "conflict_resolution": false
+      },
+      "metrics": {
+        "average_score": 0.6903417084000333,
+        "total_score": 4.832391958800233,
+        "max_score": 0.8797028810641336,
+        "min_score": 0.4998121537387934
+      },
+      "execution_time": 0.00011396408081054688,
+      "quality_scores": {
+        "requirement_completeness": 0.5094157815017064,
+        "solution_quality": 0.6836530349836449,
+        "risk_identification": 0.7453237243099491,
+        "best_practice_adoption": 0.7901883026540092,
+        "execution_efficiency": 0.4998121537387934,
+        "error_prevention": 0.7242960805479968,
+        "knowledge_utilization": 0.8797028810641336
+      },
+      "error_count": 3,
+      "timestamp": "2026-01-17T12:07:07.881801"
+    },
+    {
+      "experiment_name": "Conflict Resolution Only",
+      "configuration": {
+        "human_machine_meeting": false,
+        "expert_knowledge_binding": false,
+        "conflict_resolution": true
+      },
+      "metrics": {
+        "average_score": 0.5765287923381364,
+        "total_score": 4.035701546366955,
+        "max_score": 0.7385223385774735,
+        "min_score": 0.4735551909760786
+      },
+      "execution_time": 4.601478576660156e-05,
+      "quality_scores": {
+        "requirement_completeness": 0.4988492779843946,
+        "solution_quality": 0.5977954061401463,
+        "risk_identification": 0.7385223385774735,
+        "best_practice_adoption": 0.4735551909760786,
+        "execution_efficiency": 0.513272774129761,
+        "error_prevention": 0.7246816658719266,
+        "knowledge_utilization": 0.4890248926871741
+      },
+      "error_count": 1,
+      "timestamp": "2026-01-17T12:07:07.882110"
+    },
+    {
+      "experiment_name": "Full System",
+      "configuration": {
+        "human_machine_meeting": true,
+        "expert_knowledge_binding": true,
+        "conflict_resolution": true
+      },
+      "metrics": {
+        "average_score": 0.9003894373390423,
+        "total_score": 6.3027260613732965,
+        "max_score": 1.0,
+        "min_score": 0.7787909985061039
+      },
+      "execution_time": 0.0007092952728271484,
+      "quality_scores": {
+        "requirement_completeness": 0.7787909985061039,
+        "solution_quality": 1.0,
+        "risk_identification": 0.8466393911678372,
+        "best_practice_adoption": 0.9018454891884722,
+        "execution_efficiency": 0.8026313328292045,
+        "error_prevention": 0.9728188496816791,
+        "knowledge_utilization": 1.0
+      },
+      "error_count": 0,
+      "timestamp": "2026-01-17T12:07:07.883109"
+    },
+    {
+      "experiment_name": "Baseline",
+      "configuration": {
+        "human_machine_meeting": false,
+        "expert_knowledge_binding": false,
+        "conflict_resolution": false
+      },
+      "metrics": {
+        "average_score": 0.7081049050453662,
+        "total_score": 4.956734335317563,
+        "max_score": 0.7949752270382379,
+        "min_score": 0.6262397725408677
+      },
+      "execution_time": 0.10062646865844727,
+      "quality_scores": {
+        "requirement_completeness": 0.6901846157692445,
+        "solution_quality": 0.7760060781140409,
+        "risk_identification": 0.6596371428512285,
+        "best_practice_adoption": 0.649622976826915,
+        "execution_efficiency": 0.6262397725408677,
+        "error_prevention": 0.7949752270382379,
+        "knowledge_utilization": 0.7600685221770285
+      },
+      "error_count": 4,
+      "timestamp": "2026-01-17T12:07:07.985615"
+    },
+    {
+      "experiment_name": "Meeting Only",
+      "configuration": {
+        "human_machine_meeting": true,
+        "expert_knowledge_binding": false,
+        "conflict_resolution": false
+      },
+      "metrics": {
+        "average_score": 0.7908772488265402,
+        "total_score": 5.536140741785782,
+        "max_score": 0.9774108819525393,
+        "min_score": 0.6854867865481713
+      },
+      "execution_time": 0.0003299713134765625,
+      "quality_scores": {
+        "requirement_completeness": 0.9774108819525393,
+        "solution_quality": 0.9199545076180958,
+        "risk_identification": 0.6854867865481713,
+        "best_practice_adoption": 0.7400770624569734,
+        "execution_efficiency": 0.7549241450409198,
+        "error_prevention": 0.7337746736500512,
+        "knowledge_utilization": 0.7245126845190308
+      },
+      "error_count": 2,
+      "timestamp": "2026-01-17T12:07:07.986349"
+    },
+    {
+      "experiment_name": "Expert Knowledge Only",
+      "configuration": {
+        "human_machine_meeting": false,
+        "expert_knowledge_binding": true,
+        "conflict_resolution": false
+      },
+      "metrics": {
+        "average_score": 0.8937775472055999,
+        "total_score": 6.256442830439199,
+        "max_score": 1.0,
+        "min_score": 0.6922340842458199
+      },
+      "execution_time": 7.033348083496094e-05,
+      "quality_scores": {
+        "requirement_completeness": 0.7757343494954745,
+        "solution_quality": 0.8719445353163762,
+        "risk_identification": 0.9918544512932089,
+        "best_practice_adoption": 1.0,
+        "execution_efficiency": 0.6922340842458199,
+        "error_prevention": 0.9246754100883192,
+        "knowledge_utilization": 1.0
+      },
+      "error_count": 3,
+      "timestamp": "2026-01-17T12:07:07.986752"
+    },
+    {
+      "experiment_name": "Conflict Resolution Only",
+      "configuration": {
+        "human_machine_meeting": false,
+        "expert_knowledge_binding": false,
+        "conflict_resolution": true
+      },
+      "metrics": {
+        "average_score": 0.7908405550895197,
+        "total_score": 5.535883885626638,
+        "max_score": 0.9892283755628917,
+        "min_score": 0.6183609385552034
+      },
+      "execution_time": 1.7881393432617188e-05,
+      "quality_scores": {
+        "requirement_completeness": 0.7459802774828415,
+        "solution_quality": 0.8032593851354994,
+        "risk_identification": 0.9892283755628917,
+        "best_practice_adoption": 0.6375185245155173,
+        "execution_efficiency": 0.793250860984782,
+        "error_prevention": 0.9482855233899027,
+        "knowledge_utilization": 0.6183609385552034
+      },
+      "error_count": 4,
+      "timestamp": "2026-01-17T12:07:07.986946"
+    },
+    {
+      "experiment_name": "Full System",
+      "configuration": {
+        "human_machine_meeting": true,
+        "expert_knowledge_binding": true,
+        "conflict_resolution": true
+      },
+      "metrics": {
+        "average_score": 0.9916057976394307,
+        "total_score": 6.941240583476015,
+        "max_score": 1.0,
+        "min_score": 0.9412405834760146
+      },
+      "execution_time": 0.0003895759582519531,
+      "quality_scores": {
+        "requirement_completeness": 1.0,
+        "solution_quality": 1.0,
+        "risk_identification": 1.0,
+        "best_practice_adoption": 1.0,
+        "execution_efficiency": 0.9412405834760146,
+        "error_prevention": 1.0,
+        "knowledge_utilization": 1.0
+      },
+      "error_count": 0,
+      "timestamp": "2026-01-17T12:07:07.987627"
+    },
+    {
+      "experiment_name": "Baseline",
+      "configuration": {
+        "human_machine_meeting": false,
+        "expert_knowledge_binding": false,
+        "conflict_resolution": false
+      },
+      "metrics": {
+        "average_score": 0.38866511423981714,
+        "total_score": 2.72065579967872,
+        "max_score": 0.45269500553949027,
+        "min_score": 0.3588473951441648
+      },
+      "execution_time": 0.10050415992736816,
+      "quality_scores": {
+        "requirement_completeness": 0.37848743115681727,
+        "solution_quality": 0.3588473951441648,
+        "risk_identification": 0.36847878600408907,
+        "best_practice_adoption": 0.45269500553949027,
+        "execution_efficiency": 0.3883655108989439,
+        "error_prevention": 0.37551605601190535,
+        "knowledge_utilization": 0.3982656149233095
+      },
+      "error_count": 2,
+      "timestamp": "2026-01-17T12:07:08.089175"
+    },
+    {
+      "experiment_name": "Meeting Only",
+      "configuration": {
+        "human_machine_meeting": true,
+        "expert_knowledge_binding": false,
+        "conflict_resolution": false
+      },
+      "metrics": {
+        "average_score": 0.45586958760008295,
+        "total_score": 3.1910871132005805,
+        "max_score": 0.6137617608935745,
+        "min_score": 0.312696042645166
+      },
+      "execution_time": 0.00043773651123046875,
+      "quality_scores": {
+        "requirement_completeness": 0.6137617608935745,
+        "solution_quality": 0.5745184781561281,
+        "risk_identification": 0.34462039535977507,
+        "best_practice_adoption": 0.35321971724540613,
+        "execution_efficiency": 0.5103870864274013,
+        "error_prevention": 0.312696042645166,
+        "knowledge_utilization": 0.4818836324731293
+      },
+      "error_count": 3,
+      "timestamp": "2026-01-17T12:07:08.089851"
+    },
+    {
+      "experiment_name": "Expert Knowledge Only",
+      "configuration": {
+        "human_machine_meeting": false,
+        "expert_knowledge_binding": true,
+        "conflict_resolution": false
+      },
+      "metrics": {
+        "average_score": 0.5530006628317446,
+        "total_score": 3.8710046398222127,
+        "max_score": 0.7263770215780835,
+        "min_score": 0.3639391795423925
+      },
+      "execution_time": 7.43865966796875e-05,
+      "quality_scores": {
+        "requirement_completeness": 0.3985357937501117,
+        "solution_quality": 0.5353640350683098,
+        "risk_identification": 0.5651430332705045,
+        "best_practice_adoption": 0.6060025629211709,
+        "execution_efficiency": 0.3639391795423925,
+        "error_prevention": 0.6756430136916396,
+        "knowledge_utilization": 0.7263770215780835
+      },
+      "error_count": 3,
+      "timestamp": "2026-01-17T12:07:08.090228"
+    },
+    {
+      "experiment_name": "Conflict Resolution Only",
+      "configuration": {
+        "human_machine_meeting": false,
+        "expert_knowledge_binding": false,
+        "conflict_resolution": true
+      },
+      "metrics": {
+        "average_score": 0.4784430732314765,
+        "total_score": 3.3491015126203356,
+        "max_score": 0.7099590619313789,
+        "min_score": 0.31160708233211426
+      },
+      "execution_time": 2.5272369384765625e-05,
+      "quality_scores": {
+        "requirement_completeness": 0.3200359042018762,
+        "solution_quality": 0.4770919603873799,
+        "risk_identification": 0.6587325371173833,
+        "best_practice_adoption": 0.31160708233211426,
+        "execution_efficiency": 0.4695779050186682,
+        "error_prevention": 0.7099590619313789,
+        "knowledge_utilization": 0.402097061631535
+      },
+      "error_count": 0,
+      "timestamp": "2026-01-17T12:07:08.090451"
+    },
+    {
+      "experiment_name": "Full System",
+      "configuration": {
+        "human_machine_meeting": true,
+        "expert_knowledge_binding": true,
+        "conflict_resolution": true
+      },
+      "metrics": {
+        "average_score": 0.8295137646471035,
+        "total_score": 5.806596352529724,
+        "max_score": 1.0,
+        "min_score": 0.6587035081258482
+      },
+      "execution_time": 0.0003211498260498047,
+      "quality_scores": {
+        "requirement_completeness": 0.816604326510587,
+        "solution_quality": 0.7926571622555989,
+        "risk_identification": 0.7692035869311589,
+        "best_practice_adoption": 0.9808044721548167,
+        "execution_efficiency": 0.6587035081258482,
+        "error_prevention": 0.7886232965517144,
+        "knowledge_utilization": 1.0
+      },
+      "error_count": 1,
+      "timestamp": "2026-01-17T12:07:08.091072"
+    },
+    {
+      "experiment_name": "Baseline",
+      "configuration": {
+        "human_machine_meeting": false,
+        "expert_knowledge_binding": false,
+        "conflict_resolution": false
+      },
+      "metrics": {
+        "average_score": 0.4073496254986885,
+        "total_score": 2.8514473784908194,
+        "max_score": 0.4595930981312558,
+        "min_score": 0.3653336706729319
+      },
+      "execution_time": 0.10030770301818848,
+      "quality_scores": {
+        "requirement_completeness": 0.39849977686044424,
+        "solution_quality": 0.39745951895133436,
+        "risk_identification": 0.4020310250849186,
+        "best_practice_adoption": 0.4595930981312558,
+        "execution_efficiency": 0.3653336706729319,
+        "error_prevention": 0.4377048752474399,
+        "knowledge_utilization": 0.3908254135424948
+      },
+      "error_count": 3,
+      "timestamp": "2026-01-17T12:07:08.192231"
+    },
+    {
+      "experiment_name": "Meeting Only",
+      "configuration": {
+        "human_machine_meeting": true,
+        "expert_knowledge_binding": false,
+        "conflict_resolution": false
+      },
+      "metrics": {
+        "average_score": 0.507555738426959,
+        "total_score": 3.5528901689887133,
+        "max_score": 0.7390541593344883,
+        "min_score": 0.4309553660779265
+      },
+      "execution_time": 0.00037217140197753906,
+      "quality_scores": {
+        "requirement_completeness": 0.7390541593344883,
+        "solution_quality": 0.47852827146319066,
+        "risk_identification": 0.4683967577854007,
+        "best_practice_adoption": 0.4722456987083794,
+        "execution_efficiency": 0.5070004099084016,
+        "error_prevention": 0.4309553660779265,
+        "knowledge_utilization": 0.45670950571092633
+      },
+      "error_count": 1,
+      "timestamp": "2026-01-17T12:07:08.193037"
+    },
+    {
+      "experiment_name": "Expert Knowledge Only",
+      "configuration": {
+        "human_machine_meeting": false,
+        "expert_knowledge_binding": true,
+        "conflict_resolution": false
+      },
+      "metrics": {
+        "average_score": 0.5542597256119931,
+        "total_score": 3.879818079283952,
+        "max_score": 0.7645283996361344,
+        "min_score": 0.31535649968362206
+      },
+      "execution_time": 6.270408630371094e-05,
+      "quality_scores": {
+        "requirement_completeness": 0.4813302375555812,
+        "solution_quality": 0.563478200478662,
+        "risk_identification": 0.5583631846872615,
+        "best_practice_adoption": 0.6300405501791937,
+        "execution_efficiency": 0.31535649968362206,
+        "error_prevention": 0.5667210070634972,
+        "knowledge_utilization": 0.7645283996361344
+      },
+      "error_count": 2,
+      "timestamp": "2026-01-17T12:07:08.193298"
+    },
+    {
+      "experiment_name": "Conflict Resolution Only",
+      "configuration": {
+        "human_machine_meeting": false,
+        "expert_knowledge_binding": false,
+        "conflict_resolution": true
+      },
+      "metrics": {
+        "average_score": 0.4637340910201786,
+        "total_score": 3.24613863714125,
+        "max_score": 0.6302033558156628,
+        "min_score": 0.31214602341056125
+      },
+      "execution_time": 1.430511474609375e-05,
+      "quality_scores": {
+        "requirement_completeness": 0.49831306124908736,
+        "solution_quality": 0.42719312624087924,
+        "risk_identification": 0.6302033558156628,
+        "best_practice_adoption": 0.4052261311544688,
+        "execution_efficiency": 0.4098060415324014,
+        "error_prevention": 0.5632508977381893,
+        "knowledge_utilization": 0.31214602341056125
+      },
+      "error_count": 0,
+      "timestamp": "2026-01-17T12:07:08.193559"
+    },
+    {
+      "experiment_name": "Full System",
+      "configuration": {
+        "human_machine_meeting": true,
+        "expert_knowledge_binding": true,
+        "conflict_resolution": true
+      },
+      "metrics": {
+        "average_score": 0.7888581064997309,
+        "total_score": 5.522006745498116,
+        "max_score": 1.0,
+        "min_score": 0.6259741711489597
+      },
+      "execution_time": 0.0003428459167480469,
+      "quality_scores": {
+        "requirement_completeness": 0.6783563069295053,
+        "solution_quality": 0.9070240686812844,
+        "risk_identification": 0.7303821922917011,
+        "best_practice_adoption": 0.8085979042838791,
+        "execution_efficiency": 0.6259741711489597,
+        "error_prevention": 0.7716721021627863,
+        "knowledge_utilization": 1.0
+      },
+      "error_count": 0,
+      "timestamp": "2026-01-17T12:07:08.194240"
+    },
+    {
+      "experiment_name": "Baseline",
+      "configuration": {
+        "human_machine_meeting": false,
+        "expert_knowledge_binding": false,
+        "conflict_resolution": false
+      },
+      "metrics": {
+        "average_score": 0.5330549999793609,
+        "total_score": 3.731384999855526,
+        "max_score": 0.5888723460827872,
+        "min_score": 0.44943737790208516
+      },
+      "execution_time": 0.10066986083984375,
+      "quality_scores": {
+        "requirement_completeness": 0.5351925525434194,
+        "solution_quality": 0.512198183883043,
+        "risk_identification": 0.5888723460827872,
+        "best_practice_adoption": 0.44943737790208516,
+        "execution_efficiency": 0.5181241705460784,
+        "error_prevention": 0.5846680867603862,
+        "knowledge_utilization": 0.5428922821377269
+      },
+      "error_count": 4,
+      "timestamp": "2026-01-17T12:07:08.296016"
+    },
+    {
+      "experiment_name": "Meeting Only",
+      "configuration": {
+        "human_machine_meeting": true,
+        "expert_knowledge_binding": false,
+        "conflict_resolution": false
+      },
+      "metrics": {
+        "average_score": 0.5446990136983022,
+        "total_score": 3.8128930958881155,
+        "max_score": 0.7023132300175817,
+        "min_score": 0.434796016464899
+      },
+      "execution_time": 0.0003693103790283203,
+      "quality_scores": {
+        "requirement_completeness": 0.7023132300175817,
+        "solution_quality": 0.6982458701933313,
+        "risk_identification": 0.4403346048740526,
+        "best_practice_adoption": 0.49054746197436466,
+        "execution_efficiency": 0.589111041682261,
+        "error_prevention": 0.434796016464899,
+        "knowledge_utilization": 0.4575448706816253
+      },
+      "error_count": 1,
+      "timestamp": "2026-01-17T12:07:08.296851"
+    },
+    {
+      "experiment_name": "Expert Knowledge Only",
+      "configuration": {
+        "human_machine_meeting": false,
+        "expert_knowledge_binding": true,
+        "conflict_resolution": false
+      },
+      "metrics": {
+        "average_score": 0.7138254346298198,
+        "total_score": 4.996778042408739,
+        "max_score": 0.8655499869760364,
+        "min_score": 0.4445579693480724
+      },
+      "execution_time": 5.5789947509765625e-05,
+      "quality_scores": {
+        "requirement_completeness": 0.4445579693480724,
+        "solution_quality": 0.6911652310629859,
+        "risk_identification": 0.8470815631942562,
+        "best_practice_adoption": 0.8655499869760364,
+        "execution_efficiency": 0.5482036103635095,
+        "error_prevention": 0.7446805770031686,
+        "knowledge_utilization": 0.8555391044607096
+      },
+      "error_count": 2,
+      "timestamp": "2026-01-17T12:07:08.297147"
+    },
+    {
+      "experiment_name": "Conflict Resolution Only",
+      "configuration": {
+        "human_machine_meeting": false,
+        "expert_knowledge_binding": false,
+        "conflict_resolution": true
+      },
+      "metrics": {
+        "average_score": 0.611561341201221,
+        "total_score": 4.280929388408547,
+        "max_score": 0.7326061537035705,
+        "min_score": 0.47147290064163627
+      },
+      "execution_time": 1.811981201171875e-05,
+      "quality_scores": {
+        "requirement_completeness": 0.5748236813414727,
+        "solution_quality": 0.6580493128906489,
+        "risk_identification": 0.7285569966974919,
+        "best_practice_adoption": 0.5518875554213744,
+        "execution_efficiency": 0.47147290064163627,
+        "error_prevention": 0.7326061537035705,
+        "knowledge_utilization": 0.563532787712352
+      },
+      "error_count": 1,
+      "timestamp": "2026-01-17T12:07:08.297398"
+    },
+    {
+      "experiment_name": "Full System",
+      "configuration": {
+        "human_machine_meeting": true,
+        "expert_knowledge_binding": true,
+        "conflict_resolution": true
+      },
+      "metrics": {
+        "average_score": 0.9282629879007572,
+        "total_score": 6.497840915305301,
+        "max_score": 1.0,
+        "min_score": 0.7562087882375574
+      },
+      "execution_time": 0.00043773651123046875,
+      "quality_scores": {
+        "requirement_completeness": 0.9286815144685453,
+        "solution_quality": 0.9110234542796508,
+        "risk_identification": 0.9878755071338987,
+        "best_practice_adoption": 1.0,
+        "execution_efficiency": 0.7562087882375574,
+        "error_prevention": 0.9140516511856488,
+        "knowledge_utilization": 1.0
+      },
+      "error_count": 1,
+      "timestamp": "2026-01-17T12:07:08.298077"
+    },
+    {
+      "experiment_name": "Baseline",
+      "configuration": {
+        "human_machine_meeting": false,
+        "expert_knowledge_binding": false,
+        "conflict_resolution": false
+      },
+      "metrics": {
+        "average_score": 0.36868722903462725,
+        "total_score": 2.5808106032423908,
+        "max_score": 0.4684138823458738,
+        "min_score": 0.3175170108224806
+      },
+      "execution_time": 0.10050439834594727,
+      "quality_scores": {
+        "requirement_completeness": 0.3424878587710493,
+        "solution_quality": 0.3175170108224806,
+        "risk_identification": 0.3287272989392007,
+        "best_practice_adoption": 0.3561295282845743,
+        "execution_efficiency": 0.35429711322115787,
+        "error_prevention": 0.4684138823458738,
+        "knowledge_utilization": 0.4132379108580543
+      },
+      "error_count": 2,
+      "timestamp": "2026-01-17T12:07:08.399732"
+    },
+    {
+      "experiment_name": "Meeting Only",
+      "configuration": {
+        "human_machine_meeting": true,
+        "expert_knowledge_binding": false,
+        "conflict_resolution": false
+      },
+      "metrics": {
+        "average_score": 0.44790937000979814,
+        "total_score": 3.135365590068587,
+        "max_score": 0.5891524930457802,
+        "min_score": 0.30757989855414536
+      },
+      "execution_time": 0.00048661231994628906,
+      "quality_scores": {
+        "requirement_completeness": 0.5891524930457802,
+        "solution_quality": 0.4550885872391137,
+        "risk_identification": 0.30757989855414536,
+        "best_practice_adoption": 0.3592221198867235,
+        "execution_efficiency": 0.5603629011859826,
+        "error_prevention": 0.4433530793085376,
+        "knowledge_utilization": 0.420606510848304
+      },
+      "error_count": 2,
+      "timestamp": "2026-01-17T12:07:08.400718"
+    },
+    {
+      "experiment_name": "Expert Knowledge Only",
+      "configuration": {
+        "human_machine_meeting": false,
+        "expert_knowledge_binding": true,
+        "conflict_resolution": false
+      },
+      "metrics": {
+        "average_score": 0.5705902874413135,
+        "total_score": 3.994132012089194,
+        "max_score": 0.7496040000539512,
+        "min_score": 0.37320250325351956
+      },
+      "execution_time": 0.0001232624053955078,
+      "quality_scores": {
+        "requirement_completeness": 0.38433689545768596,
+        "solution_quality": 0.5284630101991491,
+        "risk_identification": 0.6903734716700142,
+        "best_practice_adoption": 0.7496040000539512,
+        "execution_efficiency": 0.37320250325351956,
+        "error_prevention": 0.6159312838356306,
+        "knowledge_utilization": 0.6522208476192434
+      },
+      "error_count": 1,
+      "timestamp": "2026-01-17T12:07:08.401254"
+    },
+    {
+      "experiment_name": "Conflict Resolution Only",
+      "configuration": {
+        "human_machine_meeting": false,
+        "expert_knowledge_binding": false,
+        "conflict_resolution": true
+      },
+      "metrics": {
+        "average_score": 0.5229780712236136,
+        "total_score": 3.660846498565295,
+        "max_score": 0.734641009239196,
+        "min_score": 0.39033708866888617
+      },
+      "execution_time": 4.124641418457031e-05,
+      "quality_scores": {
+        "requirement_completeness": 0.4357400687247308,
+        "solution_quality": 0.5434047187960122,
+        "risk_identification": 0.734641009239196,
+        "best_practice_adoption": 0.4861569396883515,
+        "execution_efficiency": 0.39033708866888617,
+        "error_prevention": 0.6392587454570566,
+        "knowledge_utilization": 0.43130792799106177
+      },
+      "error_count": 0,
+      "timestamp": "2026-01-17T12:07:08.401591"
+    },
+    {
+      "experiment_name": "Full System",
+      "configuration": {
+        "human_machine_meeting": true,
+        "expert_knowledge_binding": true,
+        "conflict_resolution": true
+      },
+      "metrics": {
+        "average_score": 0.8143641737620502,
+        "total_score": 5.700549216334351,
+        "max_score": 0.8999131616508412,
+        "min_score": 0.724170915068858
+      },
+      "execution_time": 0.0007555484771728516,
+      "quality_scores": {
+        "requirement_completeness": 0.724170915068858,
+        "solution_quality": 0.8716506997797319,
+        "risk_identification": 0.8106946504386559,
+        "best_practice_adoption": 0.8512338993271349,
+        "execution_efficiency": 0.7399398371942616,
+        "error_prevention": 0.8029460528748674,
+        "knowledge_utilization": 0.8999131616508412
+      },
+      "error_count": 0,
+      "timestamp": "2026-01-17T12:07:08.402849"
+    },
+    {
+      "experiment_name": "Baseline",
+      "configuration": {
+        "human_machine_meeting": false,
+        "expert_knowledge_binding": false,
+        "conflict_resolution": false
+      },
+      "metrics": {
+        "average_score": 0.4250279418376484,
+        "total_score": 2.975195592863539,
+        "max_score": 0.49736362719311555,
+        "min_score": 0.31940457302221353
+      },
+      "execution_time": 0.10034513473510742,
+      "quality_scores": {
+        "requirement_completeness": 0.48167661223210323,
+        "solution_quality": 0.36475723375089675,
+        "risk_identification": 0.49736362719311555,
+        "best_practice_adoption": 0.3918017391526165,
+        "execution_efficiency": 0.45052288966930076,
+        "error_prevention": 0.4696689178432927,
+        "knowledge_utilization": 0.31940457302221353
+      },
+      "error_count": 2,
+      "timestamp": "2026-01-17T12:07:08.504721"
+    },
+    {
+      "experiment_name": "Meeting Only",
+      "configuration": {
+        "human_machine_meeting": true,
+        "expert_knowledge_binding": false,
+        "conflict_resolution": false
+      },
+      "metrics": {
+        "average_score": 0.48880786528064657,
+        "total_score": 3.421655056964526,
+        "max_score": 0.5762667210513928,
+        "min_score": 0.44093132283881337
+      },
+      "execution_time": 0.00043201446533203125,
+      "quality_scores": {
+        "requirement_completeness": 0.5762667210513928,
+        "solution_quality": 0.48734453360778596,
+        "risk_identification": 0.44093132283881337,
+        "best_practice_adoption": 0.4625554665785778,
+        "execution_efficiency": 0.5082081818839121,
+        "error_prevention": 0.4871097166056545,
+        "knowledge_utilization": 0.4592391143983891
+      },
+      "error_count": 2,
+      "timestamp": "2026-01-17T12:07:08.505587"
+    },
+    {
+      "experiment_name": "Expert Knowledge Only",
+      "configuration": {
+        "human_machine_meeting": false,
+        "expert_knowledge_binding": true,
+        "conflict_resolution": false
+      },
+      "metrics": {
+        "average_score": 0.5893665434738053,
+        "total_score": 4.125565804316637,
+        "max_score": 0.7492625719174096,
+        "min_score": 0.3799491815909925
+      },
+      "execution_time": 7.891654968261719e-05,
+      "quality_scores": {
+        "requirement_completeness": 0.49150140348161864,
+        "solution_quality": 0.6626676088765631,
+        "risk_identification": 0.5875401726772761,
+        "best_practice_adoption": 0.6079966688334819,
+        "execution_efficiency": 0.3799491815909925,
+        "error_prevention": 0.6466481969392954,
+        "knowledge_utilization": 0.7492625719174096
+      },
+      "error_count": 3,
+      "timestamp": "2026-01-17T12:07:08.505881"
+    },
+    {
+      "experiment_name": "Conflict Resolution Only",
+      "configuration": {
+        "human_machine_meeting": false,
+        "expert_knowledge_binding": false,
+        "conflict_resolution": true
+      },
+      "metrics": {
+        "average_score": 0.45262031577312734,
+        "total_score": 3.1683422104118915,
+        "max_score": 0.60742392060004,
+        "min_score": 0.31662861707760065
+      },
+      "execution_time": 2.6226043701171875e-05,
+      "quality_scores": {
+        "requirement_completeness": 0.31662861707760065,
+        "solution_quality": 0.5422829174373328,
+        "risk_identification": 0.60742392060004,
+        "best_practice_adoption": 0.3976374056641763,
+        "execution_efficiency": 0.319436031103923,
+        "error_prevention": 0.594538488378469,
+        "knowledge_utilization": 0.3903948301503494
+      },
+      "error_count": 3,
+      "timestamp": "2026-01-17T12:07:08.506320"
+    },
+    {
+      "experiment_name": "Full System",
+      "configuration": {
+        "human_machine_meeting": true,
+        "expert_knowledge_binding": true,
+        "conflict_resolution": true
+      },
+      "metrics": {
+        "average_score": 0.8104066575868182,
+        "total_score": 5.672846603107727,
+        "max_score": 1.0,
+        "min_score": 0.5663591254521967
+      },
+      "execution_time": 0.0004968643188476562,
+      "quality_scores": {
+        "requirement_completeness": 0.7002296599448125,
+        "solution_quality": 0.8457584132839353,
+        "risk_identification": 0.7992263059139707,
+        "best_practice_adoption": 0.842241052215771,
+        "execution_efficiency": 0.5663591254521967,
+        "error_prevention": 0.9190320462970407,
+        "knowledge_utilization": 1.0
+      },
+      "error_count": 1,
+      "timestamp": "2026-01-17T12:07:08.507150"
+    }
+  ],
+  "analysis": {
+    "Baseline": {
+      "count": 8,
+      "avg_score_mean": 0.45069085856640373,
+      "avg_score_std": 0.131979258384023,
+      "error_count_mean": 2.875,
+      "error_count_std": 0.8345229603962802,
+      "execution_time_mean": 0.1005067527294159,
+      "execution_time_std": 0.00019275285077195492
+    },
+    "Meeting Only": {
+      "count": 8,
+      "avg_score_mean": 0.5204146810883225,
+      "avg_score_std": 0.12345073160550342,
+      "error_count_mean": 1.75,
+      "error_count_std": 0.7071067811865476,
+      "execution_time_mean": 0.0004267394542694092,
+      "execution_time_std": 0.00010677924062906415
+    },
+    "Expert Knowledge Only": {
+      "count": 8,
+      "avg_score_mean": 0.6381147228908894,
+      "avg_score_std": 0.12230507000276454,
+      "error_count_mean": 2.375,
+      "error_count_std": 0.7440238091428449,
+      "execution_time_mean": 8.338689804077148e-05,
+      "execution_time_std": 2.3918624315052116e-05
+    },
+    "Conflict Resolution Only": {
+      "count": 8,
+      "avg_score_mean": 0.5366879489279578,
+      "avg_score_std": 0.12382378189996841,
+      "error_count_mean": 1.25,
+      "error_count_std": 1.4880476182856899,
+      "execution_time_mean": 2.6613473892211914e-05,
+      "execution_time_std": 1.1339259164605801e-05
+    },
+    "Full System": {
+      "count": 8,
+      "avg_score_mean": 0.8434294425544625,
+      "avg_score_std": 0.09480136048398928,
+      "error_count_mean": 0.375,
+      "error_count_std": 0.5175491695067657,
+      "execution_time_mean": 0.0004716813564300537,
+      "execution_time_std": 0.00017225502210952524
+    }
+  }
+}

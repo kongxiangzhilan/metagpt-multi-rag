@@ -1,0 +1,102 @@
+{
+  "expert_profile": {
+    "expert_id": "arch_bob_wang",
+    "name": "Bob Wang",
+    "role": "Architect",
+    "expertise_level": "expert",
+    "domains": [
+      "系统架构",
+      "微服务",
+      "分布式系统",
+      "性能优化"
+    ],
+    "years_of_experience": 12,
+    "specializations": [
+      "云原生架构",
+      "高并发系统",
+      "数据架构",
+      "安全架构"
+    ],
+    "working_style": {
+      "approach": "系统性思考",
+      "documentation": "架构图+文档",
+      "technology_selection": "稳定性优先"
+    },
+    "preferences": {
+      "architecture_pattern": "微服务+事件驱动",
+      "database": "读写分离+分库分表",
+      "caching": "多层缓存策略"
+    },
+    "bio": "Bob是一位资深系统架构师，专注于大规模分布式系统设计，在电商和金融领域有丰富的架构经验。",
+    "contact_info": {}
+  },
+  "knowledge_items": {
+    "arch_antipattern_monolith": {
+      "id": "arch_antipattern_monolith",
+      "title": "单体架构的常见陷阱",
+      "content": "\n单体架构在以下情况下容易出现问题：\n\n1. 代码耦合度过高\n   - 模块间依赖复杂\n   - 难以独立测试和部署\n   - 技术债务累积\n\n2. 数据库设计问题\n   - 所有模块共享同一个数据库\n   - 数据模型混乱\n   - 性能瓶颈难以解决\n\n3. 团队协作困难\n   - 多个团队修改同一代码库\n   - 代码冲突频繁\n   - 发布协调复杂\n\n避免策略：\n- 采用模块化设计\n- 明确模块边界\n- 使用领域驱动设计\n- 考虑微服务拆分时机\n            ",
+      "knowledge_type": "anti_pattern",
+      "domain": "系统架构",
+      "tags": [
+        "单体架构",
+        "微服务",
+        "模块化"
+      ],
+      "confidence_score": 0.9,
+      "usage_count": 0,
+      "success_rate": 1.0,
+      "created_at": "2026-01-17T10:24:34.080525",
+      "updated_at": "2026-01-17T10:24:34.080525",
+      "context": {}
+    }
+  },
+  "failure_cases": {
+    "arch_failure_premature_microservices": {
+      "case_id": "arch_failure_premature_microservices",
+      "title": "过早微服务化导致的复杂性爆炸",
+      "description": "某创业公司在产品初期就采用了微服务架构，由于业务边界不清晰，导致服务拆分不合理，系统复杂度急剧增加，开发效率严重下降。",
+      "context": {
+        "company_stage": "创业公司",
+        "team_size": 5,
+        "business_maturity": "早期",
+        "technical_debt": "高"
+      },
+      "root_causes": [
+        "业务边界不清晰",
+        "团队规模不足以支撑微服务",
+        "缺乏微服务治理经验",
+        "过度设计"
+      ],
+      "warning_signs": [
+        "服务数量超过团队规模",
+        "服务间调用关系复杂",
+        "部署和监控困难",
+        "开发效率下降"
+      ],
+      "lessons_learned": [
+        "先从单体架构开始",
+        "等业务边界清晰后再拆分",
+        "团队规模要匹配架构复杂度",
+        "渐进式架构演进"
+      ],
+      "prevention_strategies": [
+        "采用模块化单体架构",
+        "建立清晰的业务边界",
+        "投资基础设施和工具",
+        "培养团队微服务能力"
+      ],
+      "severity": 5,
+      "frequency": 2,
+      "domain": "系统架构",
+      "tags": [
+        "微服务",
+        "过度设计",
+        "复杂性"
+      ],
+      "created_at": "2026-01-17T10:24:34.080549"
+    }
+  },
+  "success_cases": {},
+  "effectiveness_scores": {},
+  "saved_at": "2026-01-17T10:24:34.083469"
+}

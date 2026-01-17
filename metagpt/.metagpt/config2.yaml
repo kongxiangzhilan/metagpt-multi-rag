@@ -1,0 +1,5 @@
+llm:
+  api_type: "openai"  # or azure / ollama / groq etc. Check LLMType for more options
+  model: "qwen/qwen3-235b-a22b"  # or gpt-3.5-turbo
+  base_url: "https://openrouter.ai/api/v1"  # or forward url / other llm url
+  api_key: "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"

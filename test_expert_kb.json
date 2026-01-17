@@ -1,0 +1,115 @@
+{
+  "expert_profile": {
+    "expert_id": "test_pm_001",
+    "name": "测试产品经理",
+    "role": "ProductManager",
+    "expertise_level": "senior",
+    "domains": [
+      "产品管理",
+      "用户体验"
+    ],
+    "years_of_experience": 5,
+    "specializations": [
+      "B2B产品",
+      "数据分析"
+    ],
+    "working_style": {
+      "approach": "data_driven"
+    },
+    "preferences": {
+      "documentation": "detailed"
+    },
+    "bio": "",
+    "contact_info": {}
+  },
+  "knowledge_items": {
+    "test_knowledge_001": {
+      "id": "test_knowledge_001",
+      "title": "用户故事编写技巧",
+      "content": "用户故事应该遵循INVEST原则：Independent, Negotiable, Valuable, Estimable, Small, Testable",
+      "knowledge_type": "best_practice",
+      "domain": "产品管理",
+      "tags": [
+        "用户故事",
+        "需求分析",
+        "敏捷开发"
+      ],
+      "confidence_score": 0.9,
+      "usage_count": 0,
+      "success_rate": 1.0,
+      "created_at": "2026-01-17T10:23:37.580191",
+      "updated_at": "2026-01-17T10:23:37.580191",
+      "context": {}
+    }
+  },
+  "failure_cases": {
+    "test_failure_001": {
+      "case_id": "test_failure_001",
+      "title": "需求变更频繁导致项目延期",
+      "description": "由于需求变更管理不当，项目延期3个月",
+      "context": {
+        "project_type": "电商平台",
+        "team_size": 8
+      },
+      "root_causes": [
+        "需求不明确",
+        "变更流程缺失"
+      ],
+      "warning_signs": [
+        "频繁的需求讨论",
+        "开发进度缓慢"
+      ],
+      "lessons_learned": [
+        "建立变更管理流程",
+        "需求冻结机制"
+      ],
+      "prevention_strategies": [
+        "需求评审",
+        "变更影响评估"
+      ],
+      "severity": 4,
+      "frequency": 3,
+      "domain": "产品管理",
+      "tags": [
+        "需求变更",
+        "项目管理"
+      ],
+      "created_at": "2026-01-17T10:23:37.580290"
+    }
+  },
+  "success_cases": {
+    "test_success_001": {
+      "case_id": "test_success_001",
+      "title": "敏捷开发成功交付",
+      "description": "采用敏捷开发方法，按时高质量交付产品",
+      "context": {
+        "methodology": "scrum",
+        "team_size": 6
+      },
+      "key_factors": [
+        "清晰的用户故事",
+        "定期回顾"
+      ],
+      "best_practices": [
+        "每日站会",
+        "迭代规划"
+      ],
+      "reusable_patterns": [
+        "Scrum框架",
+        "用户故事模板"
+      ],
+      "metrics": {
+        "velocity": 25.0,
+        "quality": 4.5
+      },
+      "domain": "产品管理",
+      "tags": [
+        "敏捷开发",
+        "项目成功"
+      ],
+      "created_at": "2026-01-17T10:23:37.580385"
+    }
+  },
+  "effectiveness_scores": {},
+  "saved_at": "2026-01-17T10:23:37.581383"
+}

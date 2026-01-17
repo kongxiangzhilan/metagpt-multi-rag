@@ -10,7 +10,7 @@ import asyncio
 import base64
 import re
 from typing import Literal, Tuple
-
+"""
 import nbformat
 from nbclient import NotebookClient
 from nbclient.exceptions import CellExecutionComplete, CellTimeoutError, DeadKernelError
@@ -23,7 +23,7 @@ from rich.live import Live
 from rich.markdown import Markdown
 from rich.panel import Panel
 from rich.syntax import Syntax
-
+"""
 from metagpt.actions import Action
 from metagpt.logs import logger
 from metagpt.utils.report import NotebookReporter

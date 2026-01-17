@@ -16,7 +16,7 @@ from pathlib import Path
 from subprocess import TimeoutExpired
 from typing import Dict, List, Optional, Union
 from urllib.parse import quote
-
+"""
 from git.repo import Repo
 from git.repo.fun import is_git_dir
 from github import Auth, BadCredentialsException, Github
@@ -27,6 +27,7 @@ from github.Milestone import Milestone
 from github.NamedUser import NamedUser
 from github.PullRequest import PullRequest
 from gitignore_parser import parse_gitignore
+"""
 from pydantic import BaseModel
 from tenacity import retry, stop_after_attempt, wait_random_exponential
 

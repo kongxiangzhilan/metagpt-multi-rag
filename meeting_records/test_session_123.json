@@ -1,0 +1,62 @@
+{
+  "session_id": "test_session_123",
+  "meeting_context": {
+    "project_name": "",
+    "project_description": "",
+    "business_goals": [],
+    "technical_requirements": [],
+    "constraints": [],
+    "stakeholders": [],
+    "timeline": "",
+    "budget": "",
+    "success_criteria": [],
+    "risk_factors": []
+  },
+  "role_requirements": {},
+  "task_definitions": {},
+  "conversation_history": [
+    {
+      "role": "human",
+      "content": "开发一个电商网站",
+      "timestamp": "2026-01-17T10:13:37.956396",
+      "metadata": {
+        "phase": "initialization"
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "请详细描述这个项目的核心目标和价值主张？",
+      "timestamp": "2026-01-17T10:13:37.956465",
+      "metadata": {
+        "phase": "initialization",
+        "question_type": "initialization"
+      }
+    },
+    {
+      "role": "human",
+      "content": "这是一个B2C电商平台，主要销售电子产品",
+      "timestamp": "2026-01-17T10:13:37.957008",
+      "metadata": {
+        "phase": "initialization"
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "这个项目要解决什么具体的业务问题？",
+      "timestamp": "2026-01-17T10:13:37.957064",
+      "metadata": {
+        "phase": "initialization",
+        "question_type": "initialization"
+      }
+    }
+  ],
+  "phase_completion": {
+    "initialization": false,
+    "requirement_gathering": false,
+    "role_definition": false,
+    "task_breakdown": false,
+    "validation": false,
+    "finalization": false
+  },
+  "timestamp": "2026-01-17T10:13:37.958828"
+}

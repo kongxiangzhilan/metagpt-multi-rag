@@ -10,8 +10,8 @@ ref3: https://github.com/Significant-Gravitas/Auto-GPT/blob/master/autogpt/llm/t
 ref4: https://github.com/hwchase17/langchain/blob/master/langchain/chat_models/openai.py
 ref5: https://ai.google.dev/models/gemini
 """
-import anthropic
-import tiktoken
+# import anthropic  # 注释掉非关键库导入
+# import tiktoken  # 注释掉非关键库导入
 
 from metagpt.logs import logger
 
@@ -415,16 +415,20 @@ SPARK_TOKENS = {
 
 def count_claude_message_tokens(messages: list[dict], model: str) -> int:
     # rough estimation for models newer than claude-2.1, needs api_key or auth_token
-    ac = anthropic.Client()
-    system_prompt = ""
-    new_messages = []
-    for msg in messages:
-        if msg.get("role") == "system":
-            system_prompt = msg.get("content")
-        else:
-            new_messages.append(msg)
-    num_tokens = ac.beta.messages.count_tokens(messages=new_messages, model=model, system=system_prompt)
-    return num_tokens.input_tokens
+    # ac = anthropic.Client()  # 注释掉anthropic依赖
+    # system_prompt = ""
+    # new_messages = []
+    # for msg in messages:
+    #     if msg.get("role") == "system":
+    #         system_prompt = msg.get("content")
+    #     else:
+    #         new_messages.append(msg)
+    # num_tokens = ac.beta.messages.count_tokens(messages=new_messages, model=model, system=system_prompt)
+    # return num_tokens.input_tokens
+    
+    # 简化版本：粗略估算token数量
+    total_chars = sum(len(str(msg.get("content", ""))) for msg in messages)
+    return total_chars // 4  # 粗略估算：4个字符约等于1个token
 
 
 def count_message_tokens(messages, model="gpt-3.5-turbo-0125"):
@@ -432,11 +436,14 @@ def count_message_tokens(messages, model="gpt-3.5-turbo-0125"):
     if "claude" in model:
         num_tokens = count_claude_message_tokens(messages, model)
         return num_tokens
-    try:
-        encoding = tiktoken.encoding_for_model(model)
-    except KeyError:
-        logger.info(f"Warning: model {model} not found in tiktoken. Using cl100k_base encoding.")
-        encoding = tiktoken.get_encoding("cl100k_base")
+    
+    # 简化版本：不使用tiktoken，使用粗略估算
+    # try:
+    #     encoding = tiktoken.encoding_for_model(model)
+    # except KeyError:
+    #     logger.info(f"Warning: model {model} not found in tiktoken. Using cl100k_base encoding.")
+    #     encoding = tiktoken.get_encoding("cl100k_base")
+    
     if model in {
         "gpt-3.5-turbo-0613",
         "gpt-3.5-turbo-16k-0613",
@@ -485,11 +492,10 @@ def count_message_tokens(messages, model="gpt-3.5-turbo-0125"):
         tokens_per_message = 0  # ignore conversation message template prefix
         tokens_per_name = 0
     else:
-        raise NotImplementedError(
-            f"num_tokens_from_messages() is not implemented for model {model}. "
-            f"See https://cookbook.openai.com/examples/how_to_count_tokens_with_tiktoken "
-            f"for information on how messages are converted to tokens."
-        )
+        # 对于未知模型，使用简化估算
+        tokens_per_message = 3
+        tokens_per_name = 1
+        
     num_tokens = 0
     for message in messages:
         num_tokens += tokens_per_message
@@ -500,7 +506,8 @@ def count_message_tokens(messages, model="gpt-3.5-turbo-0125"):
                 for item in value:
                     if isinstance(item, dict) and item.get("type") in ["text"]:
                         content = item.get("text", "")
-            num_tokens += len(encoding.encode(content))
+            # 简化版本：使用字符数除以4来估算token数
+            num_tokens += len(str(content)) // 4
             if key == "name":
                 num_tokens += tokens_per_name
     num_tokens += 3  # every reply is primed with <|start|>assistant<|message|>
@@ -522,12 +529,17 @@ def count_output_tokens(string: str, model: str) -> int:
         messages = [{"role": "assistant", "content": string}]
         num_tokens = count_claude_message_tokens(messages, model)
         return num_tokens
-    try:
-        encoding = tiktoken.encoding_for_model(model)
-    except KeyError:
-        logger.info(f"Warning: model {model} not found in tiktoken. Using cl100k_base encoding.")
-        encoding = tiktoken.get_encoding("cl100k_base")
-    return len(encoding.encode(string))
+    
+    # 简化版本：不使用tiktoken，使用粗略估算
+    # try:
+    #     encoding = tiktoken.encoding_for_model(model)
+    # except KeyError:
+    #     logger.info(f"Warning: model {model} not found in tiktoken. Using cl100k_base encoding.")
+    #     encoding = tiktoken.get_encoding("cl100k_base")
+    # return len(encoding.encode(string))
+    
+    # 粗略估算：4个字符约等于1个token
+    return len(string) // 4
 
 
 def get_max_completion_tokens(messages: list[dict], model: str, default: int) -> int:

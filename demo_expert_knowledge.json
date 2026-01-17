@@ -1,0 +1,135 @@
+{
+  "expert_profile": {
+    "expert_id": "pm_expert_001",
+    "name": "资深产品经理Alice",
+    "role": "ProductManager",
+    "expertise_level": "senior",
+    "domains": [
+      "产品管理",
+      "用户体验",
+      "需求分析"
+    ],
+    "years_of_experience": 8,
+    "specializations": [
+      "在线教育",
+      "用户增长",
+      "数据分析"
+    ],
+    "working_style": {
+      "approach": "用户导向",
+      "decision_making": "数据驱动"
+    },
+    "preferences": {
+      "documentation": "详细PRD",
+      "methodology": "敏捷开发"
+    },
+    "bio": "",
+    "contact_info": {}
+  },
+  "knowledge_items": {
+    "pm_bp_001": {
+      "id": "pm_bp_001",
+      "title": "在线教育产品需求分析最佳实践",
+      "content": "\n在线教育产品需求分析要点：\n1. 深入了解目标用户群体（学生、老师、家长）\n2. 分析学习场景和使用环境\n3. 关注学习效果和用户体验\n4. 考虑内容版权和安全问题\n5. 设计合理的激励机制\n            ",
+      "knowledge_type": "best_practice",
+      "domain": "产品管理",
+      "tags": [
+        "在线教育",
+        "需求分析",
+        "用户体验"
+      ],
+      "confidence_score": 0.95,
+      "usage_count": 0,
+      "success_rate": 1.0,
+      "created_at": "2026-01-17T11:31:03.136650",
+      "updated_at": "2026-01-17T11:31:03.136650",
+      "context": {}
+    }
+  },
+  "failure_cases": {
+    "pm_fail_001": {
+      "case_id": "pm_fail_001",
+      "title": "忽视用户反馈导致产品失败",
+      "description": "某在线教育平台因为忽视用户反馈，产品设计与用户需求脱节，导致用户流失严重",
+      "context": {
+        "product_type": "在线教育",
+        "user_group": "K12学生",
+        "team_size": 10
+      },
+      "root_causes": [
+        "缺乏用户调研",
+        "产品设计闭门造车",
+        "反馈收集机制不完善"
+      ],
+      "warning_signs": [
+        "用户活跃度下降",
+        "负面评价增多",
+        "功能使用率低"
+      ],
+      "lessons_learned": [
+        "建立用户反馈循环",
+        "定期进行用户调研",
+        "快速迭代优化"
+      ],
+      "prevention_strategies": [
+        "用户访谈",
+        "数据监控",
+        "A/B测试",
+        "用户反馈系统"
+      ],
+      "severity": 4,
+      "frequency": 3,
+      "domain": "产品管理",
+      "tags": [
+        "用户反馈",
+        "产品失败",
+        "在线教育"
+      ],
+      "created_at": "2026-01-17T11:31:03.137204"
+    }
+  },
+  "success_cases": {
+    "pm_success_001": {
+      "case_id": "pm_success_001",
+      "title": "用户导向的产品设计成功案例",
+      "description": "通过深入的用户研究和持续的用户反馈收集，成功打造了受欢迎的在线学习平台",
+      "context": {
+        "methodology": "用户导向设计",
+        "research_methods": [
+          "用户访谈",
+          "问卷调查",
+          "行为分析"
+        ]
+      },
+      "key_factors": [
+        "深入用户研究",
+        "快速原型验证",
+        "持续优化迭代"
+      ],
+      "best_practices": [
+        "用户画像建立",
+        "用户旅程映射",
+        "反馈闭环管理"
+      ],
+      "reusable_patterns": [
+        "用户研究模板",
+        "反馈收集流程",
+        "迭代优化机制"
+      ],
+      "metrics": {
+        "用户满意度": 4.5,
+        "用户留存率": 0.85,
+        "功能使用率": 0.78
+      },
+      "domain": "产品管理",
+      "tags": [
+        "用户研究",
+        "产品成功",
+        "在线教育"
+      ],
+      "created_at": "2026-01-17T11:31:03.137620"
+    }
+  },
+  "effectiveness_scores": {},
+  "saved_at": "2026-01-17T11:31:03.142462"
+}
