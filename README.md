@@ -1,5 +1,5 @@
 
-# MetaGPT: Human-KB One-to-One Multi-Agent Framework
+# Human-KB One-to-One Multi-Agent Framework
 
 <p align="center">
 <a href=""><img src="docs/resources/MetaGPT-new-log.png" alt="MetaGPT logo: Enable GPT to work in a software company, collaborating to tackle more complex tasks." width="150px"></a>
