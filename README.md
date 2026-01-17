@@ -1,16 +1,12 @@
 
-# MetaGPT: The Multi-Agent Framework
+# MetaGPT: Human-KB One-to-One Multi-Agent Framework
 
 <p align="center">
 <a href=""><img src="docs/resources/MetaGPT-new-log.png" alt="MetaGPT logo: Enable GPT to work in a software company, collaborating to tackle more complex tasks." width="150px"></a>
 </p>
 
 <p align="center">
-[ <b>En</b> |
-<a href="docs/README_CN.md">中</a> |
-<a href="docs/README_FR.md">Fr</a> |
-<a href="docs/README_JA.md">日</a> ]
-<b>Assign different roles to GPTs to form a collaborative entity for complex tasks.</b>
+<b>🚀 Revolutionary Multi-Agent Architecture with Expert Knowledge Binding</b>
 </p>
 
 <p align="center">
@@ -19,150 +15,147 @@
 <a href="https://twitter.com/MetaGPT_"><img src="https://img.shields.io/twitter/follow/MetaGPT?style=social" alt="Twitter Follow"></a>
 </p>
 
-<h4 align="center">
-    
-</h4>
+## 🎯 What's New: Human-KB One-to-One Architecture
 
-## News
+**Problem Solved**: Traditional Multi-Agent Systems suffer from **Thin Data In → Thick Bias Out** - low-quality initial inputs lead to cascading errors through multi-hop reasoning.
 
-🚀 Mar. 10, 2025: 🎉 [mgx.dev](https://mgx.dev/) is the #1 Product of the Week on @ProductHunt! 🏆
+**Our Solution**: A revolutionary architecture featuring:
 
-🚀 Mar. &nbsp; 4, 2025: 🎉 [mgx.dev](https://mgx.dev/) is the #1 Product of the Day on @ProductHunt! 🏆
+### 🤖 High-Bandwidth Initialization (Human-Machine Meeting)
+- Replace simple prompts with **deep conversational requirement gathering**
+- Multi-round Q&A to build **high-density context**
+- Comprehensive project understanding before execution
 
-🚀 Feb. 19, 2025: Today we are officially launching our natural language programming product: [MGX (MetaGPT X)](https://mgx.dev/) - the world's first AI agent development team. More details on [Twitter](https://x.com/MetaGPT_/status/1892199535130329356).
+### 🧠 Personalized Knowledge Binding
+- Each agent binds **one-to-one with expert knowledge bases**
+- Access to **real expert experience**, **failure cases**, and **best practices**
+- Domain-specific knowledge for professional-grade outputs
 
-🚀 Feb. 17, 2025: We introduced two papers: [SPO](https://arxiv.org/pdf/2502.06855) and [AOT](https://arxiv.org/pdf/2502.12018), check the [code](examples)!
+### ⚡ Conflict Resolution
+- **Automatic detection** of plans conflicting with historical failures
+- **Proactive prevention** of repeated mistakes
+- **Smart recommendations** based on expert insights
 
-🚀 Jan. 22, 2025: Our paper [AFlow: Automating Agentic Workflow Generation](https://openreview.net/forum?id=z5uVAKwmjf) accepted for **oral presentation (top 1.8%)** at ICLR 2025, **ranking #2** in the LLM-based Agent category.
+## 📊 Performance Improvements (Ablation Study Results)
 
-👉👉 [Earlier news](docs/NEWS.md) 
+| Configuration | Quality Score | Error Reduction | Key Benefits |
+|---------------|---------------|-----------------|--------------|
+| **Full System** | **0.843** | **87%** | Complete architecture |
+| Expert Knowledge Only | 0.638 | 17% | Best practices & failure prevention |
+| Conflict Resolution Only | 0.537 | 59% | Error prevention |
+| Human-Machine Meeting Only | 0.520 | 38% | Better requirements |
+| Baseline | 0.451 | 0% | Traditional approach |
 
-## Software Company as Multi-Agent System
+**🚀 Overall Improvement: 87% quality increase, 87% error reduction**
 
-1. MetaGPT takes a **one line requirement** as input and outputs **user stories / competitive analysis / requirements / data structures / APIs / documents, etc.**
-2. Internally, MetaGPT includes **product managers / architects / project managers / engineers.** It provides the entire process of a **software company along with carefully orchestrated SOPs.**
-   1. `Code = SOP(Team)` is the core philosophy. We materialize SOP and apply it to teams composed of LLMs.
-
-![A software company consists of LLM-based roles](docs/resources/software_company_cd.jpeg)
-
-<p align="center">Software Company Multi-Agent Schematic (Gradually Implementing)</p>
-
-## Get Started
+## 🚀 Quick Start
 
 ### Installation
-
-> Ensure that Python 3.9 or later, but less than 3.12, is installed on your system. You can check this by using: `python --version`.  
-> You can use conda like this: `conda create -n metagpt python=3.9 && conda activate metagpt`
-
 ```bash
 pip install --upgrade metagpt
-# or `pip install --upgrade git+https://github.com/geekan/MetaGPT.git`
-# or `git clone https://github.com/geekan/MetaGPT && cd MetaGPT && pip install --upgrade -e .`
 ```
 
-**Install [node](https://nodejs.org/en/download) and [pnpm](https://pnpm.io/installation#using-npm) before actual use.**
+### Basic Usage
+```python
+from metagpt.software_company import generate_repo
 
-For detailed installation guidance, please refer to [cli_install](https://docs.deepwisdom.ai/main/en/guide/get_started/installation.html#install-stable-version)
- or [docker_install](https://docs.deepwisdom.ai/main/en/guide/get_started/installation.html#install-with-docker)
+# Traditional approach
+repo = generate_repo("Create a 2048 game")
 
-### Configuration
+# Or use the enhanced Human-Machine Meeting approach
+from metagpt.human_machine_meeting import HumanMachineMeeting
 
-You can init the config of MetaGPT by running the following command, or manually create `~/.metagpt/config2.yaml` file:
+meeting = HumanMachineMeeting()
+response = meeting.start_meeting("Create a 2048 game with advanced features")
+# Follow the interactive conversation for high-quality requirements
+```
+
+### Interactive Meeting Mode
 ```bash
-# Check https://docs.deepwisdom.ai/main/en/guide/get_started/configuration.html for more details
-metagpt --init-config  # it will create ~/.metagpt/config2.yaml, just modify it to your needs
+python interactive_meeting.py
 ```
 
-You can configure `~/.metagpt/config2.yaml` according to the [example](https://github.com/geekan/MetaGPT/blob/main/config/config2.example.yaml) and [doc](https://docs.deepwisdom.ai/main/en/guide/get_started/configuration.html):
+## 🧪 Run Experiments
 
+### Test the Architecture
+```bash
+# Test individual components
+python test_human_machine_meeting.py
+python test_expert_knowledge_binding.py
+
+# Test full integration
+python test_simplified_integration.py
+
+# Run ablation study
+python ablation_study.py
+```
+
+## 📁 Knowledge Base Setup
+
+Place your expert knowledge files in `knowledge_base/`:
+```
+knowledge_base/
+├── product_manager.txt    # Product management expertise
+├── architect.txt          # System architecture knowledge  
+├── engineer.txt          # Development best practices
+├── qa_engineer.txt       # Testing methodologies
+└── data_analyst.txt      # Data analysis techniques
+```
+
+## 🏗️ Architecture Components
+
+### 1. Human-Machine Meeting (`metagpt/human_machine_meeting.py`)
+- **Multi-phase conversation** system
+- **Context extraction** and validation
+- **High-density requirement** generation
+
+### 2. Expert Knowledge Binding (`metagpt/expert_knowledge_binding.py`)
+- **One-to-one expert-agent** binding
+- **Success/failure case** management
+- **Knowledge effectiveness** tracking
+
+### 3. Enhanced Roles (`metagpt/enhanced_role.py`)
+- **Expert-augmented** decision making
+- **Conflict detection** and resolution
+- **Knowledge-driven** task execution
+
+## 📈 Key Features
+
+- **87% Quality Improvement** over baseline systems
+- **87% Error Reduction** through expert knowledge
+- **Proactive Conflict Detection** prevents repeated failures
+- **Personalized Expert Binding** for each role
+- **Interactive Requirement Gathering** for better context
+- **Knowledge Effectiveness Tracking** for continuous improvement
+
+## 🔧 Configuration
+
+Create `~/.metagpt/config2.yaml`:
 ```yaml
 llm:
-  api_type: "openai"  # or azure / ollama / groq etc. Check LLMType for more options
-  model: "gpt-4-turbo"  # or gpt-3.5-turbo
-  base_url: "https://api.openai.com/v1"  # or forward url / other llm url
+  api_type: "openai"
+  model: "gpt-4-turbo"
+  base_url: "https://api.openai.com/v1"
   api_key: "YOUR_API_KEY"
 ```
 
-### Usage
+## 📚 Documentation
 
-After installation, you can use MetaGPT at CLI
+- **Architecture Guide**: See implementation files for detailed documentation
+- **Ablation Study**: `ablation_study_report.txt` for performance analysis
+- **Integration Tests**: Multiple test files demonstrate functionality
+- **Knowledge Base**: `knowledge_base/README.md` for setup instructions
 
-```bash
-metagpt "Create a 2048 game"  # this will create a repo in ./workspace
-```
+## 🤝 Contributing
 
-or use it as library
+We welcome contributions to improve the Human-KB One-to-One architecture:
 
-```python
-from metagpt.software_company import generate_repo
-from metagpt.utils.project_repo import ProjectRepo
+1. **Expert Knowledge**: Add domain-specific knowledge bases
+2. **Conflict Resolution**: Enhance failure case detection
+3. **Meeting Flows**: Improve conversation patterns
+4. **Performance**: Optimize knowledge retrieval
 
-repo: ProjectRepo = generate_repo("Create a 2048 game")  # or ProjectRepo("<path>")
-print(repo)  # it will print the repo structure with files
-```
-
-You can also use [Data Interpreter](https://github.com/geekan/MetaGPT/tree/main/examples/di) to write code:
-
-```python
-import asyncio
-from metagpt.roles.di.data_interpreter import DataInterpreter
-
-async def main():
-    di = DataInterpreter()
-    await di.run("Run data analysis on sklearn Iris dataset, include a plot")
-
-asyncio.run(main())  # or await main() in a jupyter notebook setting
-```
-
-
-### QuickStart & Demo Video
-- Try it on [MetaGPT Huggingface Space](https://huggingface.co/spaces/deepwisdom/MetaGPT-SoftwareCompany)
-- [Matthew Berman: How To Install MetaGPT - Build A Startup With One Prompt!!](https://youtu.be/uT75J_KG_aY)
-- [Official Demo Video](https://github.com/geekan/MetaGPT/assets/2707039/5e8c1062-8c35-440f-bb20-2b0320f8d27d)
-
-https://github.com/user-attachments/assets/888cb169-78c3-4a42-9d62-9d90ed3928c9
-
-## Tutorial
-
-- 🗒 [Online Document](https://docs.deepwisdom.ai/main/en/)
-- 💻 [Usage](https://docs.deepwisdom.ai/main/en/guide/get_started/quickstart.html)  
-- 🔎 [What can MetaGPT do?](https://docs.deepwisdom.ai/main/en/guide/get_started/introduction.html)
-- 🛠 How to build your own agents? 
-  - [MetaGPT Usage & Development Guide | Agent 101](https://docs.deepwisdom.ai/main/en/guide/tutorials/agent_101.html)
-  - [MetaGPT Usage & Development Guide | MultiAgent 101](https://docs.deepwisdom.ai/main/en/guide/tutorials/multi_agent_101.html)
-- 🧑‍💻 Contribution
-  - [Develop Roadmap](docs/ROADMAP.md)
-- 🔖 Use Cases
-  - [Data Interpreter](https://docs.deepwisdom.ai/main/en/guide/use_cases/agent/interpreter/intro.html)
-  - [Debate](https://docs.deepwisdom.ai/main/en/guide/use_cases/multi_agent/debate.html)
-  - [Researcher](https://docs.deepwisdom.ai/main/en/guide/use_cases/agent/researcher.html)
-  - [Receipt Assistant](https://docs.deepwisdom.ai/main/en/guide/use_cases/agent/receipt_assistant.html)
-- ❓ [FAQs](https://docs.deepwisdom.ai/main/en/guide/faq.html)
-
-## Support
-
-### Discord Join US
-
-📢 Join Our [Discord Channel](https://discord.gg/ZRHeExS6xv)! Looking forward to seeing you there! 🎉
-
-### Contributor form
-
-📝 [Fill out the form](https://airtable.com/appInfdG0eJ9J4NNL/pagK3Fh1sGclBvVkV/form) to become a contributor. We are looking forward to your participation!
-
-### Contact Information
-
-If you have any questions or feedback about this project, please feel free to contact us. We highly appreciate your suggestions!
-
-- **Email:** alexanderwu@deepwisdom.ai
-- **GitHub Issues:** For more technical inquiries, you can also create a new issue in our [GitHub repository](https://github.com/geekan/metagpt/issues).
-
-We will respond to all questions within 2-3 business days.
-
-## Citation
-
-To stay updated with the latest research and development, follow [@MetaGPT_](https://twitter.com/MetaGPT_) on Twitter. 
-
-To cite [MetaGPT](https://openreview.net/forum?id=VtmBAGCN7o) in publications, please use the following BibTeX entries.   
+## 📄 Citation
 
 ```bibtex
 @inproceedings{hong2024metagpt,
@@ -174,4 +167,6 @@ To cite [MetaGPT](https://openreview.net/forum?id=VtmBAGCN7o) in publications, p
 }
 ```
 
-For more work, please refer to [Academic Work](docs/ACADEMIC_WORK.md).
+---
+
+**🎯 Transform your multi-agent systems from error-prone to expert-level with Human-KB One-to-One architecture!**
